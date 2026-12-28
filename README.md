@@ -5,7 +5,7 @@ The Evehne's 3DXChat Tools
 
 <a href="https://www.buymeacoffee.com/evehne">Hey ! Buy me a coffee if you like my work :)</a>
 
-** [DOWNLOAD HERE](https://github.com/Evehne-X/3DXArchitect/releases) **
+[**DOWNLOAD HERE 26.12.29.0030 BETA**](https://github.com/Evehne-X/3DXArchitect/releases)
 
 ## Languages :
 - French - full
@@ -19,7 +19,6 @@ builder, a palette manager, quick paint tools, and a 2D floor-plan mode that gen
 floors, doors, windows and stairs for you.
 
 > ⚠️ **Unofficial tool — not affiliated with, endorsed by, or connected to SexGameDevil 3DXChat.**
-> It only reads and writes the room file format; it ships no game content.
 
 ---
 
@@ -54,8 +53,8 @@ Your original `.world` files are never modified in place — conversions always 
 ## License & credits
 
 Created by Evehne and now include 3DTools of DrGrafenberg. 
-SexGameDevil 3DXChat and its assets belong to their respective owners; this project is an
-independent, unofficial tool and claims no rights over them.
+SexGameDevil 3DXChat and its assets belong to their respective owners
+this project is an independent & unofficial tool.
 
 ## Screenshots
 
