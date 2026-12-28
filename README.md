@@ -12,12 +12,63 @@ The Evehne's 3DXChat Tools
 - English - full
 - Deutch - full
 
+**A desktop building & editing companion for 3DXChat rooms (`.world` files).**
 
+3DX Architect is an all-in-one toolkit to create, convert and edit rooms: a real-time 3D
+builder, a palette manager, quick paint tools, and a 2D floor-plan mode that generates walls,
+floors, doors, windows and stairs for you.
 
-<img width="1166" height="813" alt="image" src="https://github.com/user-attachments/assets/a087e24e-3bd7-46d0-8b94-bad3be1c3445" />
+> ⚠️ **Unofficial tool — not affiliated with, endorsed by, or connected to SexGameDevil 3DXChat.**
+> It only reads and writes the room file format; it ships no game content.
+
+---
+
+## Features
+
+- **3D Builder** — a live scene editor: place, move, rotate, scale, group, mirror,
+  align, duplicate and repeat objects, with gizmos, snapping and an object tree.
+- **Floor-plan mode** — draw a 2D plan and get real geometry back: multi-level walls (single or
+  double-sided), floors with stair cut-outs, doors, windows and staircases, all editable.
+- **Quick paint tools** — an eyedropper to grab the texture + color of a clicked surface, and a
+  paint bucket to apply texture, color, or both, to one object or a whole selection.
+- **Palette Manager** — organize and reuse materials and colors.
+- **Projects** — a clean project layout (project file + nodes + compiled `.world`), with import
+  and conversion of plain `.world` files and legacy projects, plus a compilation history.
+- **Built-in help** — searchable help with a table of contents and inline tool icons.
+- **Multilingual** — English, French and German.
+
+## Requirements
+
+- Windows 10 / 11.
+- No installation: it ships as a self-contained folder — unzip and run `3DXArchitect.exe`.
+
+## Getting started
+
+1. Download the latest release and unzip it anywhere.
+2. Run `3DXArchitect.exe`.
+3. Open an existing `.world` file (you'll be offered to convert it into a project), or start a
+   new project from the **File** menu.
+
+Your original `.world` files are never modified in place — conversions always work on a copy.
+
+## License & credits
+
+Created by Evehne and now include 3DTools of DrGrafenberg. 
+SexGameDevil 3DXChat and its assets belong to their respective owners; this project is an
+independent, unofficial tool and claims no rights over them.
+
+## Screenshots
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/18d47355-0738-41db-9f7a-366bac2f0d91" />
 
 <img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/4e16781f-2286-4dde-9b57-dd2e29b08829" />
 
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/abacdc69-a2ff-40b4-a499-310e72728277" />
-
 <img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/ec6ece4c-c9f4-427b-a4b2-df0d6ea4edcd" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/a4260041-9826-4b73-ac61-69728752fcab" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/ec107c4a-3fc3-4cef-b5c7-fdaa9aaf695c" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/fc625be9-4d4b-43c0-8dfe-a7d0e349337c" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/fe859e68-547e-47a7-b412-eaab93214bb9" />
