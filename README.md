@@ -37,7 +37,14 @@ floors, doors, windows and stairs for you.
 - **Projects** — a clean project layout (project file + nodes + compiled `.world`), with import
   and conversion of plain `.world` files and legacy projects, plus a compilation history.
 - **Built-in help** — searchable help with a table of contents and inline tool icons.
-- **Multilingual** — English, French and German.
+
+## New construction concepts:
+- Visual hierarchy of objects within the scene
+- New groups and subgroups, up to 5 levels deep, that can be named
+- New, complex, dynamic, and re-editable constructions
+- A new merging concept, handled within an organized (non-chaotic) node
+- Automatic detail (plan tools) generator for openings (doors, windows, stairs)
+- 
 
 <img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/4e16781f-2286-4dde-9b57-dd2e29b08829" />
 
