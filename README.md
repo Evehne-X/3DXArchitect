@@ -5,7 +5,7 @@ The Evehne's 3DXChat Tools
 
 <a href="https://www.buymeacoffee.com/evehne">Hey ! Buy me a coffee if you like my work :)</a>
 
-[**DOWNLOAD HERE 26.12.29.0030 BETA**](https://github.com/Evehne-X/3DXArchitect/releases)
+[**DOWNLOAD LAST RELEASE FROM HERE**](https://github.com/Evehne-X/3DXArchitect/releases)
 
 ## Languages :
 - French - full
