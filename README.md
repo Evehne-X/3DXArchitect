@@ -12,6 +12,9 @@ The Evehne's 3DXChat Tools
 - English - full
 - Deutch - full
 
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/18d47355-0738-41db-9f7a-366bac2f0d91" />
+
+
 **A desktop building & editing companion for 3DXChat rooms (`.world` files).**
 
 3DX Architect is an all-in-one toolkit to create, convert and edit rooms: a real-time 3D
@@ -36,6 +39,19 @@ floors, doors, windows and stairs for you.
 - **Built-in help** — searchable help with a table of contents and inline tool icons.
 - **Multilingual** — English, French and German.
 
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/4e16781f-2286-4dde-9b57-dd2e29b08829" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/ec6ece4c-c9f4-427b-a4b2-df0d6ea4edcd" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/a4260041-9826-4b73-ac61-69728752fcab" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/ec107c4a-3fc3-4cef-b5c7-fdaa9aaf695c" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/fc625be9-4d4b-43c0-8dfe-a7d0e349337c" />
+
+<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/fe859e68-547e-47a7-b412-eaab93214bb9" />
+
+
 ## Requirements
 
 - Windows 10 / 11.
@@ -56,18 +72,4 @@ Created by Evehne and now include 3DTools of DrGrafenberg.
 SexGameDevil 3DXChat and its assets belong to their respective owners
 this project is an independent & unofficial tool.
 
-## Screenshots
 
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/18d47355-0738-41db-9f7a-366bac2f0d91" />
-
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/4e16781f-2286-4dde-9b57-dd2e29b08829" />
-
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/ec6ece4c-c9f4-427b-a4b2-df0d6ea4edcd" />
-
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/a4260041-9826-4b73-ac61-69728752fcab" />
-
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/ec107c4a-3fc3-4cef-b5c7-fdaa9aaf695c" />
-
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/fc625be9-4d4b-43c0-8dfe-a7d0e349337c" />
-
-<img width="2560" height="1032" alt="image" src="https://github.com/user-attachments/assets/fe859e68-547e-47a7-b412-eaab93214bb9" />
